@@ -5,12 +5,12 @@ namespace EmergencyMonitoring.DAL;
 
 public class MonitoringDbContext : DbContext
 {
-    public DbSet<Sensor> Sensors => Set<Sensor>();
-    public DbSet<Operator> Operators => Set<Operator>();
-    public DbSet<Citizen> Citizens => Set<Citizen>();
-    public DbSet<EmergencyEvent> EmergencyEvents => Set<EmergencyEvent>();
-    public DbSet<AlertZone> AlertZones => Set<AlertZone>();
-    public DbSet<Notification> Notifications => Set<Notification>();
+    public virtual DbSet<Sensor> Sensors => Set<Sensor>();
+    public virtual DbSet<Operator> Operators => Set<Operator>();
+    public virtual DbSet<Citizen> Citizens => Set<Citizen>();
+    public virtual DbSet<EmergencyEvent> EmergencyEvents => Set<EmergencyEvent>();
+    public virtual DbSet<AlertZone> AlertZones => Set<AlertZone>();
+    public virtual DbSet<Notification> Notifications => Set<Notification>();
 
     public MonitoringDbContext() { }
 
